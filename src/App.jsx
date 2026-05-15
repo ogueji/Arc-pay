@@ -297,7 +297,7 @@ export default function App() {
     <div className="app">
       <nav className="nav">
         <div className="nav-logo">
-          arc<span className="accent">pay</span>
+          Arc<span className="accent">Pay</span>
         </div>
         <div className="nav-tag">Built on Arc - USDC Native</div>
       </nav>
